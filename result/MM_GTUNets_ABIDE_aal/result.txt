@@ -1,0 +1,49 @@
+========================================================
+=> Average test accuracy in 10-fold CV: 0.81988(0.0043)
+=> Average test sensitivity in 10-fold CV: 0.84200(0.0035)
+=> Average test specificity in 10-fold CV: 0.79433(0.0101)
+=> Average test AUC in 10-fold CV: 0.89639(0.0034)
+=> Average test F1-score in 10-fold CV: 0.83460(0.0035)
+========================================================
+========================================================
+=> Average test accuracy in 10-fold CV: 0.81988(0.0058)
+=> Average test sensitivity in 10-fold CV: 0.84001(0.0079)
+=> Average test specificity in 10-fold CV: 0.79689(0.0103)
+=> Average test AUC in 10-fold CV: 0.89915(0.0043)
+=> Average test F1-score in 10-fold CV: 0.83313(0.0053)
+========================================================
+========================================================
+=> Average test accuracy in 10-fold CV: 0.81533(0.0062)
+=> Average test sensitivity in 10-fold CV: 0.80990(0.0112)
+=> Average test specificity in 10-fold CV: 0.82171(0.0072)
+=> Average test AUC in 10-fold CV: 0.89413(0.0038)
+=> Average test F1-score in 10-fold CV: 0.82256(0.0070)
+========================================================
+========================================================
+=> Average test accuracy in 10-fold CV: 0.80957(0.0049)
+=> Average test sensitivity in 10-fold CV: 0.84653(0.0055)
+=> Average test specificity in 10-fold CV: 0.76732(0.0079)
+=> Average test AUC in 10-fold CV: 0.87955(0.0047)
+=> Average test F1-score in 10-fold CV: 0.82679(0.0040)
+========================================================
+========================================================
+=> Average test accuracy in 10-fold CV: 0.80844(0.0045)
+=> Average test sensitivity in 10-fold CV: 0.81623(0.0035)
+=> Average test specificity in 10-fold CV: 0.79939(0.0097)
+=> Average test AUC in 10-fold CV: 0.88167(0.0051)
+=> Average test F1-score in 10-fold CV: 0.82137(0.0037)
+========================================================
+========================================================
+=> Average test accuracy in 10-fold CV: 0.81301(0.0051)
+=> Average test sensitivity in 10-fold CV: 0.85069(0.0055)
+=> Average test specificity in 10-fold CV: 0.76963(0.0099)
+=> Average test AUC in 10-fold CV: 0.87990(0.0054)
+=> Average test F1-score in 10-fold CV: 0.83031(0.0041)
+========================================================
+========================================================
+=> Average test accuracy in 10-fold CV: 0.82334(0.0039)
+=> Average test sensitivity in 10-fold CV: 0.84431(0.0040)
+=> Average test specificity in 10-fold CV: 0.79945(0.0087)
+=> Average test AUC in 10-fold CV: 0.88660(0.0041)
+=> Average test F1-score in 10-fold CV: 0.83732(0.0033)
+========================================================

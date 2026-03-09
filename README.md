@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MM-GTUNets
 This repository is the official PyTorch implementation of "MM-GTUNets: Unified Multi-Modal Graph Deep
 Learning for Brain Disorders Prediction".
@@ -106,3 +107,6 @@ If you find our codes helpful, please star our project and cite our following pa
   publisher={IEEE}
 }
 ```
+=======
+# MM-GTUNets-main
+>>>>>>> e8ea90c087ce573de75672e9b3153b204c8c77de
